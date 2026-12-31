@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/kartikeybhandarkar10-web/leetcode-grind/tree/master/0054-spiral-matrix) |
+| [0118-pascals-triangle](https://github.com/kartikeybhandarkar10-web/leetcode-grind/tree/master/0118-pascals-triangle) |
 ## Matrix
 |  |
 | ------- |
@@ -15,4 +16,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/kartikeybhandarkar10-web/leetcode-grind/tree/master/0054-spiral-matrix) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0118-pascals-triangle](https://github.com/kartikeybhandarkar10-web/leetcode-grind/tree/master/0118-pascals-triangle) |
 <!---LeetCode Topics End-->
