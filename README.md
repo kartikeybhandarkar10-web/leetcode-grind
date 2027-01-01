@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/kartikeybhandarkar10-web/leetcode-grind/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/kartikeybhandarkar10-web/leetcode-grind/tree/master/0119-pascals-triangle-ii) |
 | [0152-maximum-product-subarray](https://github.com/kartikeybhandarkar10-web/leetcode-grind/tree/master/0152-maximum-product-subarray) |
+| [0229-majority-element-ii](https://github.com/kartikeybhandarkar10-web/leetcode-grind/tree/master/0229-majority-element-ii) |
 ## Matrix
 |  |
 | ------- |
@@ -30,4 +31,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/kartikeybhandarkar10-web/leetcode-grind/tree/master/0053-maximum-subarray) |
+## Hash Table
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/kartikeybhandarkar10-web/leetcode-grind/tree/master/0229-majority-element-ii) |
+## Sorting
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/kartikeybhandarkar10-web/leetcode-grind/tree/master/0229-majority-element-ii) |
+## Counting
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/kartikeybhandarkar10-web/leetcode-grind/tree/master/0229-majority-element-ii) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/kartikeybhandarkar10-web/leetcode-grind/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
