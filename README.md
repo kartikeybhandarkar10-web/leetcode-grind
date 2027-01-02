@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/kartikeybhandarkar10-web/leetcode-grind/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/kartikeybhandarkar10-web/leetcode-grind/tree/master/0054-spiral-matrix) |
+| [0075-sort-colors](https://github.com/kartikeybhandarkar10-web/leetcode-grind/tree/master/0075-sort-colors) |
 | [0118-pascals-triangle](https://github.com/kartikeybhandarkar10-web/leetcode-grind/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/kartikeybhandarkar10-web/leetcode-grind/tree/master/0119-pascals-triangle-ii) |
 | [0152-maximum-product-subarray](https://github.com/kartikeybhandarkar10-web/leetcode-grind/tree/master/0152-maximum-product-subarray) |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/kartikeybhandarkar10-web/leetcode-grind/tree/master/0075-sort-colors) |
 | [0229-majority-element-ii](https://github.com/kartikeybhandarkar10-web/leetcode-grind/tree/master/0229-majority-element-ii) |
 ## Counting
 |  |
@@ -47,4 +49,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/kartikeybhandarkar10-web/leetcode-grind/tree/master/0229-majority-element-ii) |
+## Two Pointers
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/kartikeybhandarkar10-web/leetcode-grind/tree/master/0075-sort-colors) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/kartikeybhandarkar10-web/leetcode-grind/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/kartikeybhandarkar10-web/leetcode-grind/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
